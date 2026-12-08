@@ -1,0 +1,7 @@
+/* TEAM */
+	Conception et développement : Gregory Favre
+	Lieu : Genolier, Suisse
+
+/* SITE */
+	Technique : Django, HTML5, CSS
+	Polices : Urbanist, IBM Plex Sans, IBM Plex Mono (SIL Open Font License), hébergées sur le site

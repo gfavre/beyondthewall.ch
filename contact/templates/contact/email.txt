@@ -1,0 +1,10 @@
+{% autoescape off %}Nouveau message depuis le site ({{ lang|upper }})
+
+Nom : {{ data.nom }}
+Organisation : {{ data.organisation|default:"—" }}
+E-mail : {{ data.email }}
+Téléphone : {{ data.telephone|default:"—" }}
+Sujet : {{ data.sujet|default:"—" }}
+
+{{ data.message }}
+{% endautoescape %}

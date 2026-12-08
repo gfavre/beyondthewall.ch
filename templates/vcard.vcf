@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Favre;Gregory;;;
+FN:Gregory Favre
+ORG:Beyond the Wall Sàrl
+EMAIL;TYPE=INTERNET,WORK:{{ contact_email }}
+TEL;TYPE=WORK,VOICE,CELL:+41775103085
+ADR;TYPE=WORK:;;Route de Châtel 19;Genolier;VD;1272;Suisse
+URL:https://beyondthewall.ch
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/gregoryfavre
+END:VCARD

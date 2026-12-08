@@ -1,34 +1,11 @@
-# Python bytecode:
+__pycache__/
 *.py[co]
-
-# Packaging files:
-*.egg*
-
-# Editor temp files:
-*.swp
-*~
-
-# Sphinx docs:
-build
-
-# SQLite3 database files:
-*.db
-
-# Logs:
-*.log
-
-fabsettings.py
-
-# Mac OS X hidden files
-.DS_Store
-
-# Vim swap files
-.*.sw?
-
-# SQlite
-*.sqlite
-
-# testing
-.coverage
-
+.env
+.venv/
+venv/
 staticfiles/
+*.sqlite
+*.sqlite3
+.DS_Store
+.idea/
+.coverage
