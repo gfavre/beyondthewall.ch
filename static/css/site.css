@@ -75,3 +75,16 @@ altcha-widget.altcha{display:block;
   --altcha-checkbox-border-color:#2D3441;
   --altcha-spinner-color:#2D3441;
   font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:15px}
+
+/* Captures agrandissables */
+img[data-zoom] { cursor: zoom-in; transition: opacity 0.15s; }
+img[data-zoom]:hover { opacity: 0.88; }
+img[data-zoom]:focus-visible { outline: 3px solid #E0A54A; outline-offset: 3px; }
+dialog.zoom { inset: 0; width: 100vw; height: 100vh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: transparent; cursor: zoom-out; }
+dialog.zoom[open] { display: flex; align-items: center; justify-content: center; }
+dialog.zoom::backdrop { background: rgba(29, 34, 43, 0.94); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+dialog.zoom figure { margin: 0; padding: 72px 16px 24px; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+dialog.zoom img { max-width: min(100%, 1200px); max-height: calc(100vh - 160px); width: auto; height: auto; border-radius: 8px; background: #FFFFFF; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45); }
+dialog.zoom figcaption { max-width: 70ch; font-family: 'IBM Plex Sans', system-ui, sans-serif; color: #E6E8EC; font-size: 15px; line-height: 1.5; text-align: center; }
+.zoom-close { position: fixed; top: 16px; right: 16px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.35); background: rgba(45, 52, 65, 0.85); color: #FFFFFF; font-size: 26px; line-height: 1; cursor: pointer; }
+html:has(dialog.zoom[open]) { overflow: hidden; }
