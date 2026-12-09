@@ -1,3 +1,4 @@
 Django>=5.2,<5.3
 whitenoise[brotli]>=6.9,<7
 gunicorn>=23
+altcha>=2.5,<3

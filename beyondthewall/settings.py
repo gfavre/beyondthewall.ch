@@ -107,6 +107,20 @@ SERVER_EMAIL = DEFAULT_FROM_EMAIL
 CONTACT_EMAIL = env("CONTACT_EMAIL", "contact@example.com" if DEBUG else None, required=not DEBUG)
 CONTACT_RECIPIENTS = env_list("CONTACT_RECIPIENTS") or [CONTACT_EMAIL]
 
+# Anti-robots du formulaire (voir contact/antispam.py)
+ALTCHA_HMAC_KEY = env("ALTCHA_HMAC_KEY", "")  # facultatif : dérivé de SECRET_KEY sinon
+ALTCHA_COST = int(env("ALTCHA_COST", "5000"))
+CONTACT_MIN_SECONDS = int(env("CONTACT_MIN_SECONDS", "3"))
+CONTACT_RATE_LIMIT = int(env("CONTACT_RATE_LIMIT", "5"))  # messages par heure et par adresse
+
+# Cache sur disque, partagé entre les processus gunicorn (anti-rejeu, limite d'envoi).
+CACHES = {
+    "default": {
+        "BACKEND": "django.core.cache.backends.filebased.FileBasedCache",
+        "LOCATION": env("DJANGO_CACHE_DIR", str(BASE_DIR / ".cache")),
+    }
+}
+
 # Sécurité en production (le site est derrière un proxy HTTPS).
 if not DEBUG:
     SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")

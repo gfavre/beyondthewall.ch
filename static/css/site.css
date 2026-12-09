@@ -59,3 +59,19 @@ h1,h2,h3,.vis{font-family:'Urbanist','IBM Plex Sans',system-ui,sans-serif !impor
   .js .site-nav.is-open .site-nav__links a:hover,.js .site-nav.is-open .site-nav__links a:focus-visible{background:#2D3441}
   .js .site-nav.is-open .site-nav__links a[lang]{align-self:flex-start;min-height:40px;margin:6px 14px 6px;padding:0 12px !important;border:1px solid #5B6475 !important}
 }
+
+/* Widget anti-robots ALTCHA, aux couleurs du site */
+altcha-widget.altcha{display:block;
+  --altcha-max-width:100%;
+  --altcha-border-radius:6px;
+  --altcha-border-width:1.5px;
+  --altcha-border-color:#B9BFCA;
+  --altcha-color-base:#FFFFFF;
+  --altcha-color-base-content:#14181F;
+  --altcha-color-primary:#2D3441;
+  --altcha-color-primary-content:#FFFFFF;
+  --altcha-color-success:#2F7A52;
+  --altcha-color-error:#A23B26;
+  --altcha-checkbox-border-color:#2D3441;
+  --altcha-spinner-color:#2D3441;
+  font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:15px}
