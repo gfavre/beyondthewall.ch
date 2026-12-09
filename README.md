@@ -33,15 +33,20 @@ Adresses : `/`, `/collectivites/`, `/projets/`, `/parcours/`, `/contact/` et
 
 ## Production (serveur actuel, supervisor + gunicorn)
 
-Première installation, sur le serveur :
+Installation sur le serveur (Python 3.11 sans ensurepip : pip s'installe à part) :
 
-    cd ~/apps && git clone git@github.com:gfavre/beyondthewall.ch.git beyondthewall
-    cd beyondthewall && git checkout refonte-2026     # puis master une fois fusionnée
-    python3.11 -m venv ~/.virtualenvs/beyondthewall   # Python 3.10 ou plus récent
-    ~/.virtualenvs/beyondthewall/bin/pip install -r requirements.txt
+    cd ~/apps && git clone -b refonte-2026 git@github.com:gfavre/beyondthewall.ch.git beyondthewall-2026
+    cd beyondthewall-2026
+    python3.11 -m venv --without-pip ~/.virtualenvs/beyondthewall-2026
+    curl -sS https://bootstrap.pypa.io/get-pip.py | ~/.virtualenvs/beyondthewall-2026/bin/python
+    ~/.virtualenvs/beyondthewall-2026/bin/pip install -r requirements.txt
     cp .env.example .env && chmod 600 .env            # remplir les valeurs
     cp deploy/supervisor-beyondthewall.conf ~/supervisor/beyondthewall.conf
-    ./deploy/update.sh
+    supervisorctl reread && supervisorctl update
+
+Les valeurs du `.env` qui contiennent des caractères spéciaux se mettent entre
+apostrophes. Ne pas activer d'ancien virtualenv dans la session : ses variables
+(DJANGO_SETTINGS_MODULE…) gêneraient les commandes manuelles.
 
 Mises à jour suivantes : `./deploy/update.sh` (git pull, dépendances,
 vérifications, fichiers statiques, redémarrage).
