@@ -12,9 +12,9 @@ PAGES = {
     },
     "collectivites": {
         "fr": ("Outils numériques pour les communes — Beyond the Wall",
-               "Kepchup, Budgetis, grandesalle.ch et sites communaux : des outils pensés de l’intérieur par un municipal des finances."),
+               "Kepchup, Budgetis, grandesalle et sites communaux : des outils pensés de l’intérieur par un municipal des finances."),
         "en": ("Digital tools for municipalities — Beyond the Wall",
-               "Kepchup, Budgetis, grandesalle.ch and municipal websites: tools designed from the inside by a municipal finance executive."),
+               "Kepchup, Budgetis, grandesalle and municipal websites: tools designed from the inside by a municipal finance executive."),
     },
     "projets": {
         "fr": ("Projets sur mesure — Beyond the Wall",
