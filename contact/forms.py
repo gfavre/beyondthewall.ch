@@ -1,8 +1,8 @@
 from django import forms
 
 SUBJECTS = {
-    "fr": ["Un projet sur mesure", "Un outil pour ma commune", "Conseil et gouvernance", "Autre chose"],
-    "en": ["A custom project", "A tool for my municipality", "Board and governance", "Something else"],
+    "fr": ["Un projet sur mesure", "Un outil pour ma commune", "Organisation et gouvernance", "Autre chose"],
+    "en": ["A custom project", "A tool for my municipality", "Organization and governance", "Something else"],
 }
 
 LABELS = {
