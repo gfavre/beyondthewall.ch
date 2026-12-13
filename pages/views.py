@@ -24,9 +24,9 @@ PAGES = {
     },
     "parcours": {
         "fr": ("Parcours et gouvernance — Gregory Favre",
-               "Ingénieur à l’aise dans les institutions : mandats publics, conseil d’administration, vingt ans de projets techniques."),
+               "Un regard d’ingénieur au-delà de la technique : vingt ans de projets techniques, mandats publics, conseil d’administration."),
         "en": ("Experience and governance — Gregory Favre",
-               "An engineer at home in institutions: public office, board seat, twenty years of technical projects."),
+               "An engineer’s eye, beyond the technology: twenty years of technical projects, public office, a board seat."),
     },
     "contact": {
         "fr": ("Contact — Beyond the Wall",
